@@ -2,16 +2,24 @@
   "C_Cpp.intelliSenseEngine": "default",
   "idf.extensionActivationMode": "always",
   "idf.openOcdConfigs": [
-    "board/esp32-wrover-kit-3.3v.cfg"
+    "board/esp32s3-builtin.cfg"
   ],
   "idf.currentSetup": "C:\\esp\\v5.5.4\\esp-idf",
+  "idf.pythonBinPath": "C:\\Users\\asus\\.espressif\\python_env\\idf5.5_py3.14_env\\Scripts\\python.exe",
   "idf.customExtraVars": {
-    "IDF_TARGET": "esp32"
+    "IDF_TARGET": "esp32s3"
   },
+  "idf.toolsPath": "C:\\Users\\asus\\.espressif\\tools",
   "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
   "clangd.arguments": [
     "--background-index",
     "--query-driver=**",
     "--compile-commands-dir=c:\\Users\\asus\\Desktop\\esp32+git\\sample_project\\build"
-  ]
+  ],
+  "files.associations": {
+    "*.h": "c",
+    "*.c": "c"
+  },
+  "idf.flashType": "UART",
+  "idf.portWin": "COM24"
 }

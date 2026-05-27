@@ -2,18 +2,28 @@
   "configurations": [
     {
       "name": "ESP-IDF",
-      "compilerPath": "C:\\Espressif\\tools\\xtensa-esp-elf\\esp-14.2.0_20260121\\xtensa-esp-elf\\bin\\xtensa-esp32-elf-gcc.exe",
-      "compileCommands": "${config:idf.buildPath}/compile_commands.json",
+      "compilerPath": "C:\\Espressif\\tools\\xtensa-esp-elf\\esp-14.2.0_20260121\\xtensa-esp-elf\\bin\\xtensa-esp32s3-elf-gcc.exe",
+      "compileCommands": "${workspaceFolder}/build/compile_commands.json",
       "intelliSenseMode": "gcc-x86",
       "includePath": [
-        "${workspaceFolder}/**"
+        "${workspaceFolder}/**",
+        "C:\\esp\\v5.5.4\\esp-idf\\components\\**",
+        "C:\\esp\\v5.5.4\\esp-idf\\components\\driver\\include",
+        "C:\\esp\\v5.5.4\\esp-idf\\components\\freertos\\include",
+        "C:\\esp\\v5.5.4\\esp-idf\\components\\esp_common\\include"
       ],
       "browse": {
         "path": [
-          "${workspaceFolder}"
+          "${workspaceFolder}",
+          "C:\\esp\\v5.5.4\\esp-idf\\components"
         ],
         "limitSymbolsToIncludedHeaders": true
-      }
+      },
+      "defines": [
+        "ESP_PLATFORM",
+        "IDF_VER=\"v5.5.4\"",
+        "CONFIG_IDF_TARGET_ESP32"
+      ]
     }
   ],
   "version": 4

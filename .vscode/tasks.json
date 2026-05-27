@@ -1,0 +1,74 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "C:\\esp\\v5.5.4\\esp-idf\\tools\\idf.py",
+        "build"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "IDF_PATH": "C:\\esp\\v5.5.4\\esp-idf",
+          "IDF_PYTHON_ENV_PATH": "C:\\Users\\asus\\.espressif\\python_env\\idf5.5_py3.14_env",
+          "PATH": "C:\\Users\\asus\\.espressif\\tools\\xtensa-esp-elf-gdb\\16.3_20250913\\bin;C:\\Users\\asus\\.espressif\\tools\\riscv32-esp-elf-gdb\\16.3_20250913\\bin;C:\\Users\\asus\\.espressif\\tools\\xtensa-esp-elf\\13.2.0_20230928\\bin;C:\\Users\\asus\\.espressif\\tools\\riscv32-esp-elf\\13.2.0_20230928\\bin;C:\\Users\\asus\\.espressif\\tools\\esp32ulp-elf\\2.35_20220830\\bin;C:\\Users\\asus\\.espressif\\tools\\cmake\\3.30.2\\bin;C:\\Users\\asus\\.espressif\\tools\\openocd-esp32\\v0.12.0-esp32-20230419\\openocd-esp32\\bin;C:\\Users\\asus\\.espressif\\tools\\ninja\\1.12.1;C:\\Users\\asus\\.espressif\\tools\\idf-exe\\1.0.3\\win\\x86_64;C:\\Users\\asus\\.espressif\\tools\\ccache\\4.8.3\\win\\x86_64;C:\\Users\\asus\\.espressif\\tools\\dfu-util\\0.11\\win\\x86_64;C:\\Users\\asus\\.espressif\\tools\\esp-rom-elfs\\20240717;C:\\esp\\v5.5.4\\esp-idf\\tools;C:\\Users\\asus\\.espressif\\python_env\\idf5.5_py3.14_env\\Scripts;${env:PATH}"
+        }
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": {
+        "owner": "cpp",
+        "fileLocation": "absolute",
+        "pattern": {
+          "regexp": "^(.*?):(\\d+):(\\d+):\\s+(warning|error):\\s+(.*)$",
+          "file": 1,
+          "line": 2,
+          "column": 3,
+          "severity": 4,
+          "message": 5
+        }
+      }
+    },
+    {
+      "label": "flash",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "C:\\esp\\v5.5.4\\esp-idf\\tools\\idf.py",
+        "flash"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "IDF_PATH": "C:\\esp\\v5.5.4\\esp-idf",
+          "IDF_PYTHON_ENV_PATH": "C:\\Users\\asus\\.espressif\\python_env\\idf5.5_py3.14_env",
+          "PATH": "C:\\Users\\asus\\.espressif\\tools\\xtensa-esp-elf-gdb\\16.3_20250913\\bin;C:\\Users\\asus\\.espressif\\tools\\riscv32-esp-elf-gdb\\16.3_20250913\\bin;C:\\Users\\asus\\.espressif\\tools\\xtensa-esp-elf\\13.2.0_20230928\\bin;C:\\Users\\asus\\.espressif\\tools\\riscv32-esp-elf\\13.2.0_20230928\\bin;C:\\Users\\asus\\.espressif\\tools\\esp32ulp-elf\\2.35_20220830\\bin;C:\\Users\\asus\\.espressif\\tools\\cmake\\3.30.2\\bin;C:\\Users\\asus\\.espressif\\tools\\openocd-esp32\\v0.12.0-esp32-20230419\\openocd-esp32\\bin;C:\\Users\\asus\\.espressif\\tools\\ninja\\1.12.1;C:\\Users\\asus\\.espressif\\tools\\idf-exe\\1.0.3\\win\\x86_64;C:\\Users\\asus\\.espressif\\tools\\ccache\\4.8.3\\win\\x86_64;C:\\Users\\asus\\.espressif\\tools\\dfu-util\\0.11\\win\\x86_64;C:\\Users\\asus\\.espressif\\tools\\esp-rom-elfs\\20240717;C:\\esp\\v5.5.4\\esp-idf\\tools;C:\\Users\\asus\\.espressif\\python_env\\idf5.5_py3.14_env\\Scripts;${env:PATH}"
+        }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "monitor",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "C:\\esp\\v5.5.4\\esp-idf\\tools\\idf.py",
+        "monitor"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "IDF_PATH": "C:\\esp\\v5.5.4\\esp-idf",
+          "IDF_PYTHON_ENV_PATH": "C:\\Users\\asus\\.espressif\\python_env\\idf5.5_py3.14_env",
+          "PATH": "C:\\Users\\asus\\.espressif\\tools\\xtensa-esp-elf-gdb\\16.3_20250913\\bin;C:\\Users\\asus\\.espressif\\tools\\riscv32-esp-elf-gdb\\16.3_20250913\\bin;C:\\Users\\asus\\.espressif\\tools\\xtensa-esp-elf\\13.2.0_20230928\\bin;C:\\Users\\asus\\.espressif\\tools\\riscv32-esp-elf\\13.2.0_20230928\\bin;C:\\Users\\asus\\.espressif\\tools\\esp32ulp-elf\\2.35_20220830\\bin;C:\\Users\\asus\\.espressif\\tools\\cmake\\3.30.2\\bin;C:\\Users\\asus\\.espressif\\tools\\openocd-esp32\\v0.12.0-esp32-20230419\\openocd-esp32\\bin;C:\\Users\\asus\\.espressif\\tools\\ninja\\1.12.1;C:\\Users\\asus\\.espressif\\tools\\idf-exe\\1.0.3\\win\\x86_64;C:\\Users\\asus\\.espressif\\tools\\ccache\\4.8.3\\win\\x86_64;C:\\Users\\asus\\.espressif\\tools\\dfu-util\\0.11\\win\\x86_64;C:\\Users\\asus\\.espressif\\tools\\esp-rom-elfs\\20240717;C:\\esp\\v5.5.4\\esp-idf\\tools;C:\\Users\\asus\\.espressif\\python_env\\idf5.5_py3.14_env\\Scripts;${env:PATH}"
+        }
+      },
+      "problemMatcher": []
+    }
+  ]
+}
